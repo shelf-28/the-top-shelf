@@ -1,0 +1,46 @@
+{
+  "id": "script-room",
+  "name": "Script Room",
+  "version": "1.0.0",
+  "license": "MIT",
+  "order": "03",
+  "job": "Explain",
+  "line": "Turn a niche into a video script.",
+  "tag": "Write a hook that earns the next line.",
+  "trigger": "Use when someone needs a short video script for a niche, with hooks that stop the scroll.",
+  "cover": "A 15-second Reel",
+  "example": {
+    "request": "\"Write a 15-second Reel for the first-visit checklist. Speak like a friendly coach.\"",
+    "answer": [
+      "0–4 s · Outside the gym: \"Ever sat in the parking lot because you didn't know what to do inside?\"",
+      "4–11 s · Show the checklist: \"Start here. Check in, find the lockers, and ask for a quick tour.\"",
+      "11–15 s · Walk through the door: \"Grab the free first-visit checklist.\""
+    ]
+  },
+  "demo": [
+    [
+      "ask",
+      "What should they do after watching?"
+    ],
+    [
+      "user",
+      "Grab the free checklist."
+    ],
+    [
+      "step",
+      "Found the moment: sitting in the parked car"
+    ],
+    [
+      "step",
+      "Wrote 3 angles and 3 hooks"
+    ],
+    [
+      "step",
+      "Picked the parking-lot hook as strongest"
+    ],
+    [
+      "step",
+      "Timed the script to 15 s with one next step"
+    ]
+  ]
+}

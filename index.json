@@ -1,0 +1,54 @@
+{
+  "name": "The Top Shelf",
+  "site": "Shelf 28",
+  "by": "Auctus Studios",
+  "license": "MIT",
+  "repo": "https://github.com/shelf-28/the-top-shelf",
+  "skills": [
+    {
+      "id": "product-scout",
+      "name": "Product Scout",
+      "version": "1.0.0",
+      "description": "Use when someone knows an audience but needs a small product idea they can test this week. Finds the repeated problem, ranks three ideas and returns a one-page brief with a cheap test.",
+      "path": "skills/product-scout/SKILL.md",
+      "files": [
+        "SKILL.md",
+        "prompt.txt",
+        "example.md",
+        "skill.json",
+        "README.md",
+        "evals/tasks.md"
+      ]
+    },
+    {
+      "id": "art-director",
+      "name": "Art Director",
+      "version": "1.0.0",
+      "description": "Use when a rough request needs to become a clear design brief for a product screen, thumbnail or flyer. Writes the brief, then checks the result at its real size.",
+      "path": "skills/art-director/SKILL.md",
+      "files": [
+        "SKILL.md",
+        "prompt.txt",
+        "example.md",
+        "skill.json",
+        "README.md",
+        "evals/tasks.md"
+      ]
+    },
+    {
+      "id": "script-room",
+      "name": "Script Room",
+      "version": "1.0.0",
+      "description": "Use when someone needs a short-form video script for a niche. Finds a moment the viewer recognizes, writes three angles and three hooks, then scripts the strongest with timing and shots.",
+      "path": "skills/script-room/SKILL.md",
+      "files": [
+        "SKILL.md",
+        "prompt.txt",
+        "example.md",
+        "skill.json",
+        "README.md",
+        "evals/tasks.md"
+      ]
+    }
+  ]
+}

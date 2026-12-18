@@ -1,0 +1,46 @@
+{
+  "id": "art-director",
+  "name": "Art Director",
+  "version": "1.0.0",
+  "license": "MIT",
+  "order": "02",
+  "job": "Design",
+  "line": "Give your agent a visual brief.",
+  "tag": "Turn a rough request into a visual plan.",
+  "trigger": "Use when a rough request needs to become a clear design brief for a screen, thumbnail or flyer.",
+  "cover": "A quieter first screen",
+  "example": {
+    "request": "\"Design a phone checklist for a beginner's first gym visit. Make it feel calm.\"",
+    "answer": [
+      "Design a 390 px mobile view. Lead with \"Your first visit\" and a small 0/3 progress mark.",
+      "Put three large check rows on warm white. Use dark ink and one blue action.",
+      "Keep the first task above the fold. Check contrast and tap sizes. Skip stock photos and extra buttons."
+    ]
+  },
+  "demo": [
+    [
+      "ask",
+      "Where will they open it: phone in hand at the door?"
+    ],
+    [
+      "user",
+      "Yes, on their phone in the parking lot."
+    ],
+    [
+      "step",
+      "Set the format: 390 px mobile, one screen"
+    ],
+    [
+      "step",
+      "Chose the first read: \"Your first visit\""
+    ],
+    [
+      "step",
+      "Cut stock photos and a second button"
+    ],
+    [
+      "step",
+      "Checked contrast and tap sizes: pass"
+    ]
+  ]
+}

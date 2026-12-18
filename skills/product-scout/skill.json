@@ -1,0 +1,46 @@
+{
+  "id": "product-scout",
+  "name": "Product Scout",
+  "version": "1.0.0",
+  "license": "MIT",
+  "order": "01",
+  "job": "Decide",
+  "line": "Find a product idea you can test.",
+  "tag": "Find a small product worth testing.",
+  "trigger": "Use when someone knows an audience but needs a small product idea they can test this week.",
+  "cover": "The first gym visit",
+  "example": {
+    "request": "\"I coach first-time gym members. I have one weekend to build something useful.\"",
+    "answer": [
+      "Try a phone checklist for people who freeze at the gym door. Include what to bring, where to start and how to ask for help.",
+      "Show it to five beginners before their next visit. Ask what they used afterward.",
+      "Treat the idea as unproven until you hear back."
+    ]
+  },
+  "demo": [
+    [
+      "ask",
+      "How long is your first session with a new member?"
+    ],
+    [
+      "user",
+      "About 30 minutes, then they're on their own."
+    ],
+    [
+      "step",
+      "Restated the stuck moment: the first solo visit"
+    ],
+    [
+      "step",
+      "Scored 3 ideas on effort, buyers and evidence"
+    ],
+    [
+      "step",
+      "Picked the checklist. Riskiest guess: they'd open it at the door"
+    ],
+    [
+      "step",
+      "Designed a 5-person test for next week"
+    ]
+  ]
+}
